@@ -3,8 +3,8 @@ class Rocin < Formula
 
   desc "WordStar-inspired terminal word processor with Papyrus workspace and Scribe CLI"
   homepage "https://ganymede-lab.github.io/rocin/"
-  url "https://github.com/Ganymede-Lab/rocin/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "75474ffaa1817ea5292ce496c3348fc3931ab5d51b86b1012027264bf3e385c3"
+  url "https://github.com/Ganymede-Lab/rocin/archive/refs/tags/v0.8.2.tar.gz"
+  sha256 "d5c932ea633de2df8719aa341570f411ba189c582cb1cb865fee5d3b0884d682"
   license "MIT"
   head "https://github.com/Ganymede-Lab/rocin.git", branch: "main"
 
